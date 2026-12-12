@@ -4,14 +4,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Damta%20Noviyan%20Muhamad%20Faiz&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%2020%2B%20Shipped%20Projects&descAlignY=52&descAlign=50" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F77216&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Information+Systems+Student+at+UIN+Jakarta;21+GitHub+Repos+%2B+7+Local+Systems;14+Languages+on+GitHub;Building+Toward+Cybersecurity+Leadership" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F77216&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Information+Systems+Student+at+UIN+Jakarta;24+GitHub+Repos+%2B+7+Local+Systems;14+Languages+on+GitHub;Building+Toward+Cybersecurity+Leadership" />
 
 <br>
 
 <img src="https://img.shields.io/badge/status-actively%20building-brightgreen?style=flat-square" />
 <img src="https://img.shields.io/badge/focus-full--stack%20systems-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/goal-cybersecurity%20leadership-red?style=flat-square" />
-<img src="https://img.shields.io/badge/repositories-21-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/repositories-24-orange?style=flat-square" />
 
 </div>
 
@@ -51,7 +51,7 @@ How I work:
 - I follow the latest developments in the JavaScript and TypeScript ecosystem, as well as security tooling
 - I pick real problems around me as project ideas: local shops, campus needs, gaming communities, personal needs
 - I keep security-related projects like sentinel closed until the architecture is genuinely mature
-- I currently maintain 21 repositories on GitHub (17 public, 4 private) plus 7 additional local systems not yet uploaded, including a four-cycle accounting information system and a tutoring center system I am building now
+- I currently maintain 24 repositories on GitHub (17 public, 7 private) plus 7 additional local systems not yet uploaded, including a four-cycle accounting information system, a tutoring center system, a cafe point-of-sale, and a waterfall e-ticketing system I am building now
 
 <br>
 
@@ -108,23 +108,23 @@ The order isn't arbitrary: eJPT and OSCP build technical credibility first, CISM
 
 ## Programming Language Distribution
 
-Below is the official GitHub language breakdown by byte count across all 21 repositories (public and private) as of 4 December 2026, about 9.52 MB in total. The increase since the previous version comes mainly from the new bimbel-lentera repository.
+Below is the official GitHub language breakdown by byte count across all 24 repositories (public and private) as of 12 December 2026, about 12.38 MB in total. The increase since the previous version comes mainly from three new repositories (nusapos, ulin-ka-curug, northshopbgl) and the growth of sistem-SIA.
 
 | # | Language | Share | Size |
 |---|---|---|---|
-| 1 | TypeScript | 77.7% | 7,578 KB |
-| 2 | JavaScript | 11.9% | 1,156 KB |
-| 3 | PHP | 4.1% | 402 KB |
-| 4 | Go | 2.2% | 214 KB |
-| 5 | CSS | 1.8% | 175 KB |
-| 6 | Python | 1.0% | 99 KB |
-| 7 | HTML | 0.5% | 52 KB |
-| 8 | PowerShell | 0.3% | 30 KB |
-| 9 | PL/pgSQL | 0.3% | 30 KB |
-| 10 | Dockerfile | 0.1% | 6 KB |
-| 11 | Java | 0.05% | 4 KB |
-| 12 | Batchfile | 0.02% | 2 KB |
-| 13 | Shell | 0.01% | 1 KB |
+| 1 | TypeScript | 77.5% | 9,825 KB |
+| 2 | JavaScript | 10.6% | 1,342 KB |
+| 3 | PHP | 4.4% | 564 KB |
+| 4 | CSS | 2.4% | 304 KB |
+| 5 | Python | 2.1% | 261 KB |
+| 6 | Go | 1.7% | 214 KB |
+| 7 | HTML | 0.4% | 53 KB |
+| 8 | Java | 0.3% | 42 KB |
+| 9 | PowerShell | 0.2% | 31 KB |
+| 10 | PL/pgSQL | 0.2% | 30 KB |
+| 11 | Dockerfile | 0.05% | 6 KB |
+| 12 | Shell | 0.04% | 5 KB |
+| 13 | Batchfile | 0.02% | 2 KB |
 
 One more language accounts for under 0.1%: Perl (about 1 KB, from `for-my-fav-person`). The niche languages listed in the previous version (Rust, Solidity, Erlang, HCL, Open Policy Agent, and others) no longer appear because `perpustakaan-digital`, which used to report 19 languages, now reports only 4 (TypeScript, CSS, HTML, Dockerfile).
 
@@ -134,25 +134,28 @@ The largest TypeScript and JavaScript volumes come from sistem-SIA (about 3.6 MB
 
 ### Changes Since the Previous Version
 
-1. **One new repository**: bimbel-lentera (private, a tutoring center web system).
+1. **Three new repositories** (all private): ulin-ka-curug (waterfall e-ticketing), northshopbgl (a simple in-game item shop), and nusapos (a multi-tenant point-of-sale for cafes and restaurants).
 2. **perpustakaan-digital now reports 4 languages**, not 19 as the previous README said, so it is no longer the most polyglot repository. That is now `for-my-fav-person` with 10 languages.
 3. **The local version of `premium` is still richer** than what is on GitHub: 15 languages locally (including C, C++, C#, Ruby, Rust, Scala) versus 3 on GitHub (PHP, CSS, JavaScript). The cross-language API client examples mentioned in the description likely haven't been fully pushed.
 
 ### All GitHub Repositories
 
-Data as of 4 December 2026: 21 repositories, 17 public and 4 private. Size is the repository size on GitHub, so it includes documents and assets, not only code.
+Data as of 12 December 2026: 24 repositories, 17 public and 7 private. Size is the repository size on GitHub, so it includes documents and assets, not only code.
 
 | Repository | Size | # Languages | Languages Used |
 |---|---|---|---|
-| sistem-SIA (private) | 127.1 MB | 5 | TypeScript, JavaScript, CSS, PowerShell, HTML |
-| portoprivate | 14.1 MB | 4 | TypeScript, CSS, HTML, JavaScript |
-| for-my-fav-person | 9.6 MB | 10 | TypeScript, CSS, JavaScript, HTML, Java, Python, Go, PHP, PowerShell, Perl |
-| perpustakaan-digital | 5.9 MB | 4 | TypeScript, CSS, HTML, Dockerfile |
-| agent-stack-audit | 3.6 MB | 1 | Go |
+| sistem-SIA (private) | 188.8 MB | 5 | TypeScript, JavaScript, CSS, PowerShell, HTML |
+| ulin-ka-curug (private) | 59.2 MB | 4 | TypeScript, CSS, JavaScript, HTML |
+| nusapos (private) | 44.1 MB | 8 | TypeScript, JavaScript, Java, CSS, Python, Shell, PowerShell, HTML |
+| portoprivate | 13.8 MB | 4 | TypeScript, CSS, HTML, JavaScript |
+| northshopbgl (private) | 12.7 MB | 5 | PHP, Python, CSS, JavaScript, Batchfile |
+| for-my-fav-person | 9.3 MB | 10 | TypeScript, CSS, JavaScript, HTML, Java, Python, Go, PHP, PowerShell, Perl |
+| perpustakaan-digital | 5.8 MB | 4 | TypeScript, CSS, HTML, Dockerfile |
+| agent-stack-audit | 3.5 MB | 1 | Go |
 | geprek-supply | 2.5 MB | 2 | TypeScript, JavaScript |
+| bimbel-lentera (private) | 2.5 MB | 2 | TypeScript, PL/pgSQL |
 | premium | 2.3 MB | 3 | PHP, CSS, JavaScript |
-| bimbel-lentera (private) | 2.2 MB | 2 | TypeScript, PL/pgSQL |
-| UMKM-Konsep-Sistem-Informasi | 1.1 MB | 3 | TypeScript, CSS, JavaScript |
+| UMKM-Konsep-Sistem-Informasi | 1.0 MB | 3 | TypeScript, CSS, JavaScript |
 | sentinel (private) | 791 KB | 9 | TypeScript, Python, JavaScript, PowerShell, Go, Dockerfile, CSS, PHP, Shell |
 | tugas-5 | 681 KB | 2 | HTML, JavaScript |
 | finance-web | 453 KB | 4 | TypeScript, HTML, JavaScript, CSS |
@@ -163,8 +166,8 @@ Data as of 4 December 2026: 21 repositories, 17 public and 4 private. Size is th
 | pendapatan | 100 KB | 3 | JavaScript, CSS, HTML |
 | steam-cuci-motor | 83 KB | 5 | TypeScript, CSS, Batchfile, JavaScript, HTML |
 | pertemuan-6 | 1 KB | 1 | HTML |
-| pertemuan-1 | under 1 KB | 1 | HTML |
 | catatan-belajar | empty in GitHub language data | 0 | - |
+| pertemuan-1 | under 1 KB | 1 | HTML |
 
 `pertemuan-1`, `pertemuan-2`, and `pertemuan-6` are weekly in-class exercises, hence their small size. `damta8827773` (the profile repo) is excluded since it contains no code.
 
@@ -249,6 +252,10 @@ A web application for the Accounting Information Systems course that simulates t
 - Role-based access (Project Manager, team lead, member, visitor) enforced in the database rules, not only in the interface
 - Its own colour theme and dashboard per cycle, fixed choices and input checks to reduce typing mistakes
 - A relational database design split per cycle (five databases, 118 tables) with lookup tables, plus a one-way MySQL copy for analysis
+- BPMN diagrams of all four cycles inside the app, downloadable as images or .bpmn files for BPMN tools
+- Printable documents (quotation, invoice, delivery note, purchase order), per-cycle reports, and document search
+- An AI assistant that understands the four cycles to help new team members
+- Design documents, the final report, and slides generated from a single data source
 - Hundreds of automated checks, including per-role security rule tests on an emulator
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -282,6 +289,9 @@ A web system for a primary and junior high school tutoring center, covering the 
 | sentinel | Distributed web security platform with DAST and AST-aware auto patching, a 9-language polyglot monorepo | TypeScript, Python, JavaScript, Go, and others | Private |
 | sistem-SIA | Four-cycle automotive accounting information system, a simulation for coursework | TypeScript, JavaScript, CSS | Private |
 | bimbel-lentera | Tutoring center web system: public site, parent portal, and management area | TypeScript, PL/pgSQL | Private |
+| nusapos | Multi-tenant SaaS point-of-sale for cafes and restaurants: cashier, tables and reservations, QR self-ordering, owner reports | TypeScript, JavaScript, Java, CSS | Private |
+| ulin-ka-curug | E-ticketing for 18 waterfalls in Bogor Regency: online tickets, QR codes scanned at the gate (simulated payments) | TypeScript, CSS, JavaScript, HTML | Private |
+| northshopbgl | Simple in-game item shop, framework-free PHP 8, SQLite locally and Postgres online | PHP, Python, CSS, JavaScript | Private |
 | finance-person | Personal finance tracker with Google sign-in through Firebase | TypeScript, CSS, JavaScript | Private |
 | agent-stack-audit | Read-only CLI that audits Claude Code skills, plugins, and hooks for conflicts, token overhead, and trust findings | Go | Public |
 | catatan-belajar | Personal technical notes and study discussions | - | Public |
@@ -317,7 +327,7 @@ Some of the following languages don't have standard icons on skillicons.dev, so 
 
 </div>
 
-These icons and badges represent languages and tools actually used across 21 GitHub repositories plus 7 local systems not yet uploaded, from TypeScript and JavaScript as the core foundation, to PHP for storefronts, Python for voice automation, and Go for command-line tooling and services in sentinel.
+These icons and badges represent languages and tools actually used across 24 GitHub repositories plus 7 local systems not yet uploaded, from TypeScript and JavaScript as the core foundation, to PHP for storefronts, Python for voice automation, and Go for command-line tooling and services in sentinel.
 
 <br>
 
@@ -387,7 +397,7 @@ Repositories like sentinel are internal because the security architecture is sti
 <details>
 <summary>What's the most used language?</summary>
 <br>
-TypeScript, at 77.7% of total code volume across all 21 repositories, the clear backbone of the portfolio.
+TypeScript, at 77.5% of total code volume across all 24 repositories, the clear backbone of the portfolio.
 </details>
 
 <details>

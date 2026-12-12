@@ -4,14 +4,14 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Damta%20Noviyan%20Muhamad%20Faiz&fontSize=55&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%2020%2B%20Shipped%20Projects&descAlignY=52&descAlign=50" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F77216&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Sistem+Informasi+Student+at+UIN+Jakarta;21+GitHub+Repos+%2B+7+Local+Systems;14+Languages+on+GitHub;Building+Toward+Cybersecurity+Leadership" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F77216&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Sistem+Informasi+Student+at+UIN+Jakarta;24+GitHub+Repos+%2B+7+Local+Systems;14+Languages+on+GitHub;Building+Toward+Cybersecurity+Leadership" />
 
 <br>
 
 <img src="https://img.shields.io/badge/status-actively%20building-brightgreen?style=flat-square" />
 <img src="https://img.shields.io/badge/focus-full--stack%20systems-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/goal-cybersecurity%20leadership-red?style=flat-square" />
-<img src="https://img.shields.io/badge/repositories-21-orange?style=flat-square" />
+<img src="https://img.shields.io/badge/repositories-24-orange?style=flat-square" />
 
 </div>
 
@@ -73,7 +73,7 @@ Cara kerja dan prinsip yang saya pegang:
 - Memilih masalah nyata di sekitar sebagai sumber ide proyek: warung, kampus, komunitas gamer, sampai kebutuhan personal
 - Menjaga proyek privat seperti sentinel tetap tertutup sampai arsitekturnya benar-benar matang
 - Menganggap setiap proyek kecil sebagai latihan menuju sistem berskala enterprise
-- Terus menambah jumlah repository publik dan privat, saat ini ada 21 repository (17 publik dan 4 privat), termasuk sistem informasi akuntansi 4 siklus dan sistem bimbingan belajar yang sedang saya kerjakan
+- Terus menambah jumlah repository publik dan privat, saat ini ada 24 repository (17 publik dan 7 privat), termasuk sistem informasi akuntansi 4 siklus, sistem bimbingan belajar, sistem kasir kafe, dan e-tiket wisata yang sedang saya kerjakan
 
 Ringkasan singkat: saya membangun sesuatu yang nyata di hampir setiap sisi stack full-stack modern, sambil menyiapkan diri untuk jalur karier yang jauh lebih spesifik di bidang keamanan siber.
 
@@ -125,8 +125,8 @@ Pendekatan ini sejalan dengan prinsip yang saya pegang di pengembangan software,
 | Teknologi | Konteks Pemakaian | Dipakai di |
 |---|---|---|
 | React | Library UI utama di hampir semua proyek | geprek-supply, pendapatan, esports-management-system, steam-cuci-motor |
-| TypeScript | Bahasa utama di mayoritas repository | 12 dari 21 repository |
-| Next.js | Framework pilihan untuk proyek dengan kebutuhan SSR dan routing kompleks | bimbel-lentera, sistem-SIA, finance-person, UMKM-Konsep-Sistem-Informasi, finance-web, esports-management-system |
+| TypeScript | Bahasa utama di mayoritas repository | 14 dari 24 repository |
+| Next.js | Framework pilihan untuk proyek dengan kebutuhan SSR dan routing kompleks | bimbel-lentera, sistem-SIA, ulin-ka-curug, nusapos, finance-person, UMKM-Konsep-Sistem-Informasi, finance-web, esports-management-system |
 | Tailwind CSS | Styling utama di proyek-proyek terbaru | pendapatan, sistem-SIA, finance-person |
 | Bootstrap | Proyek akademik dan legacy | tugas-5 dan proyek kampus awal |
 | HTML5 dan CSS3 | Fondasi di semua proyek berbasis web | Seluruh proyek web |
@@ -145,8 +145,8 @@ Pendekatan ini sejalan dengan prinsip yang saya pegang di pengembangan software,
 
 | Teknologi | Konteks Pemakaian | Dipakai di |
 |---|---|---|
-| MySQL | Basis data produksi untuk aplikasi transaksional, juga rancangan relasional dan salinan analisis | pendapatan, sistem-SIA, dan proyek bisnis lain |
-| PostgreSQL | Basis data produksi dengan aturan integritas di tingkat database | bimbel-lentera |
+| MySQL | Basis data produksi untuk aplikasi transaksional, juga rancangan relasional dan salinan analisis | pendapatan, sistem-SIA, nusapos (MySQL atau TiDB), dan proyek bisnis lain |
+| PostgreSQL | Basis data produksi dengan aturan integritas di tingkat database | bimbel-lentera, ulin-ka-curug |
 | SQLite | Basis data ringan untuk prototipe cepat | geprek-supply |
 | Firebase | Backend as a service (Firestore dan Auth) untuk proyek yang butuh deploy cepat | sistem-SIA, finance-person, premium, UMKM-Konsep-Sistem-Informasi |
 | Git dan GitHub | Version control untuk seluruh proyek | Semua repository |
@@ -181,6 +181,9 @@ Pendekatan ini sejalan dengan prinsip yang saya pegang di pengembangan software,
 | Bisnis dan E-commerce | steam-cuci-motor | TypeScript |
 | Bisnis dan E-commerce | UMKM-Konsep-Sistem-Informasi | TypeScript |
 | Bisnis dan E-commerce | finance-web | TypeScript |
+| Bisnis dan E-commerce | nusapos | TypeScript |
+| Bisnis dan E-commerce | ulin-ka-curug | TypeScript |
+| Bisnis dan E-commerce | northshopbgl | PHP |
 | Akuntansi dan ERP | sistem-SIA | TypeScript |
 | Pendidikan | bimbel-lentera | TypeScript |
 | Sistem Informasi Akademik | geprek-supply | TypeScript |
@@ -200,25 +203,25 @@ Pendekatan ini sejalan dengan prinsip yang saya pegang di pengembangan software,
 
 ## Distribusi Bahasa Pemrograman
 
-Data berikut adalah breakdown bahasa pemrograman resmi dari GitHub per 4 Desember 2026, dihitung dari jumlah byte kode di seluruh 21 repository (publik dan privat), total sekitar 9,52 MB. Kenaikan dari versi sebelumnya terutama berasal dari repository baru bimbel-lentera.
+Data berikut adalah breakdown bahasa pemrograman resmi dari GitHub per 12 Desember 2026, dihitung dari jumlah byte kode di seluruh 24 repository (publik dan privat), total sekitar 12,38 MB. Kenaikan dari versi sebelumnya terutama berasal dari tiga repository baru (nusapos, ulin-ka-curug, northshopbgl) dan pertumbuhan sistem-SIA.
 
 | # | Bahasa | Porsi | Ukuran | Visual |
 |---|---|---|---|---|
-| 1 | TypeScript | 77,7% | 7.578 KB | ![77.7%](https://img.shields.io/badge/-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-3178C6?style=flat-square) |
-| 2 | JavaScript | 11,9% | 1.156 KB | ![11.9%](https://img.shields.io/badge/-%E2%96%88%E2%96%88-F7DF1E?style=flat-square) |
-| 3 | PHP | 4,1% | 402 KB | ![4.1%](https://img.shields.io/badge/-%E2%96%88-777BB4?style=flat-square) |
-| 4 | Go | 2,2% | 214 KB | ![2.2%](https://img.shields.io/badge/-%E2%96%88-00ADD8?style=flat-square) |
-| 5 | CSS | 1,8% | 175 KB | ![1.8%](https://img.shields.io/badge/-%E2%96%88-1572B6?style=flat-square) |
-| 6 | Python | 1,0% | 99 KB | ![1.0%](https://img.shields.io/badge/-%E2%96%88-3776AB?style=flat-square) |
-| 7 | HTML | 0,5% | 52 KB | ![0.5%](https://img.shields.io/badge/-%E2%96%88-E34F26?style=flat-square) |
-| 8 | PowerShell | 0,3% | 30 KB | ![0.3%](https://img.shields.io/badge/-%E2%96%88-012456?style=flat-square) |
-| 9 | PL/pgSQL | 0,3% | 30 KB | ![0.3%](https://img.shields.io/badge/-%E2%96%88-336791?style=flat-square) |
-| 10 | Dockerfile | 0,1% | 6 KB | ![0.1%](https://img.shields.io/badge/-%E2%96%88-384D54?style=flat-square) |
-| 11 | Java | 0,05% | 4 KB | ![0.05%](https://img.shields.io/badge/-%E2%96%88-ED8B00?style=flat-square) |
-| 12 | Batchfile | 0,02% | 2 KB | ![0.02%](https://img.shields.io/badge/-%E2%96%88-C1F12E?style=flat-square) |
-| 13 | Shell | 0,01% | 1 KB | ![0.01%](https://img.shields.io/badge/-%E2%96%88-89E051?style=flat-square) |
+| 1 | TypeScript | 77,5% | 9.825 KB | ![77.5%](https://img.shields.io/badge/-%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88%E2%96%88-3178C6?style=flat-square) |
+| 2 | JavaScript | 10,6% | 1.342 KB | ![10.6%](https://img.shields.io/badge/-%E2%96%88-F7DF1E?style=flat-square) |
+| 3 | PHP | 4,4% | 564 KB | ![4.4%](https://img.shields.io/badge/-%E2%96%88-777BB4?style=flat-square) |
+| 4 | CSS | 2,4% | 304 KB | ![2.4%](https://img.shields.io/badge/-%E2%96%88-1572B6?style=flat-square) |
+| 5 | Python | 2,1% | 261 KB | ![2.1%](https://img.shields.io/badge/-%E2%96%88-3776AB?style=flat-square) |
+| 6 | Go | 1,7% | 214 KB | ![1.7%](https://img.shields.io/badge/-%E2%96%88-00ADD8?style=flat-square) |
+| 7 | HTML | 0,4% | 53 KB | ![0.4%](https://img.shields.io/badge/-%E2%96%88-E34F26?style=flat-square) |
+| 8 | Java | 0,3% | 42 KB | ![0.3%](https://img.shields.io/badge/-%E2%96%88-ED8B00?style=flat-square) |
+| 9 | PowerShell | 0,2% | 31 KB | ![0.2%](https://img.shields.io/badge/-%E2%96%88-012456?style=flat-square) |
+| 10 | PL/pgSQL | 0,2% | 30 KB | ![0.2%](https://img.shields.io/badge/-%E2%96%88-336791?style=flat-square) |
+| 11 | Dockerfile | 0,05% | 6 KB | ![0.05%](https://img.shields.io/badge/-%E2%96%88-384D54?style=flat-square) |
+| 12 | Shell | 0,04% | 5 KB | ![0.04%](https://img.shields.io/badge/-%E2%96%88-89E051?style=flat-square) |
+| 13 | Batchfile | 0,02% | 2 KB | ![0.02%](https://img.shields.io/badge/-%E2%96%88-C1F12E?style=flat-square) |
 
-Selain 13 bahasa di atas, ada satu bahasa lain dengan porsi di bawah 0,1%, yaitu Perl (sekitar 1 KB, dari for-my-fav-person). Bahasa niche yang tercatat di versi sebelumnya (Rust, Solidity, Erlang, HCL, Open Policy Agent, dan lainnya) tidak lagi muncul karena repository perpustakaan-digital yang dulu mencatat 19 bahasa sekarang hanya mencatat 4 (TypeScript, CSS, HTML, Dockerfile).
+Selain 13 bahasa di atas, ada satu bahasa lain dengan porsi di bawah 0,1%, yaitu Perl (sekitar 1 KB, dari for-my-fav-person). Seluruhnya tercatat 14 bahasa di GitHub.
 
 Data ini diambil langsung dari statistik bahasa GitHub, sehingga mencerminkan volume kode byte yang sebenarnya, termasuk skrip pengujian, konfigurasi, dan contoh, bukan cuma bahasa utama tiap repository.
 
@@ -226,43 +229,43 @@ Data ini diambil langsung dari statistik bahasa GitHub, sehingga mencerminkan vo
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-Bahasa dominan dengan porsi 77,7% dari total kode, terbesar dari sistem-SIA (sekitar 3,6 MB), lalu bimbel-lentera (sekitar 1,5 MB), sentinel, dan perpustakaan-digital. Dipakai konsisten di frontend berbasis React atau Next.js maupun backend berbasis Express atau Hono, biasanya dipasangkan dengan Prisma atau Firebase.
+Bahasa dominan dengan porsi 77,5% dari total kode, terbesar dari sistem-SIA (sekitar 3,7 MB), lalu nusapos (sekitar 1,8 MB), bimbel-lentera (sekitar 1,5 MB), dan sentinel. Dipakai konsisten di frontend berbasis React atau Next.js maupun backend berbasis Express atau Hono, biasanya dipasangkan dengan Prisma atau Firebase.
 
 ### JavaScript
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-Porsi 11,9%, sebagian besar berupa skrip pengujian dan perkakas di sistem-SIA (sekitar 1 MB), ditambah pendapatan, income tracker full-stack dengan React 19 dan Express 5, serta skrip konfigurasi di proyek lain.
+Porsi 10,6%, sebagian besar berupa skrip pengujian dan perkakas di sistem-SIA (sekitar 1,0 MB), ditambah nusapos, pendapatan, income tracker full-stack dengan React 19 dan Express 5, serta skrip konfigurasi di proyek lain.
 
 ### PHP
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
-Porsi 4,1%, hampir seluruhnya dari repository premium, digital goods storefront yang mengintegrasikan Midtrans untuk pembayaran dan Firebase untuk autentikasi.
+Porsi 4,4%, dari repository premium, digital goods storefront yang mengintegrasikan Midtrans untuk pembayaran dan Firebase untuk autentikasi, serta northshopbgl.
 
 ### Go
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 
-Porsi 2,2%, sebagian besar dari agent-stack-audit (sekitar 204 KB), alat baris perintah untuk mengaudit skill, plugin, dan hook Claude Code, ditambah servis di monorepo sentinel.
+Porsi 1,7%, sebagian besar dari agent-stack-audit (sekitar 204 KB), alat baris perintah untuk mengaudit skill, plugin, dan hook Claude Code, ditambah servis di monorepo sentinel.
 
 ### CSS
 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-Porsi 1,8%, terbesar dari portoprivate, sebagai styling pendukung di luar Tailwind CSS.
+Porsi 2,4%, terbesar dari portoprivate, sebagai styling pendukung di luar Tailwind CSS.
 
 ### Python
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-Porsi 1,0%, dari sentinel dan sistem-otomasi-suara, terminal voice controller berbasis model Whisper yang berjalan offline.
+Porsi 2,1%, terbesar dari northshopbgl (skrip pembuat media), lalu sentinel dan sistem-otomasi-suara, terminal voice controller berbasis model Whisper yang berjalan offline.
 
 ### HTML
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 
-Porsi 0,5%, terbesar dari finance-web, ditambah tugas-5 dan latihan perkuliahan.
+Porsi 0,4%, terbesar dari finance-web, ditambah tugas-5 dan latihan perkuliahan.
 
 ### PowerShell, Dockerfile, dan Bahasa Pendukung Lainnya
 
@@ -273,27 +276,30 @@ PowerShell muncul dari skrip otomatisasi di lingkungan Windows, terutama sentine
 
 ## Ringkasan Repository
 
-Data berikut diperbarui per 4 Desember 2026 dari GitHub, mencakup 21 repository (17 publik dan 4 privat) di luar damta8827773 yang merupakan repo profil. Ukuran adalah ukuran repository di GitHub, jadi ikut menghitung dokumen dan aset, bukan hanya kode.
+Data berikut diperbarui per 12 Desember 2026 dari GitHub, mencakup 24 repository (17 publik dan 7 privat) di luar damta8827773 yang merupakan repo profil. Ukuran adalah ukuran repository di GitHub, jadi ikut menghitung dokumen dan aset, bukan hanya kode.
 
 ### Perubahan Sejak Versi Sebelumnya
 
-1. **Satu repository baru**: bimbel-lentera (privat, sistem web bimbingan belajar).
-2. **perpustakaan-digital kini mencatat 4 bahasa**, bukan 19 seperti pada versi README sebelumnya, jadi tidak lagi menjadi repo paling poliglot. Repo paling poliglot sekarang for-my-fav-person (10 bahasa).
+1. **Tiga repository baru** (semuanya privat): ulin-ka-curug (e-tiket wisata curug), northshopbgl (toko sederhana jual beli item game), dan nusapos (sistem kasir multi-tenant untuk kafe dan restoran).
+2. **Total kode naik** dari sekitar 9,52 MB menjadi sekitar 12,38 MB, terutama dari nusapos dan sistem-SIA. Repo paling poliglot tetap for-my-fav-person (10 bahasa).
 3. **Versi lokal premium tetap lebih kaya** dibanding yang ada di GitHub: lokal memakai 15 bahasa (termasuk C, C++, C#, Ruby, Rust, Scala), sedangkan versi GitHub berisi 3 bahasa (PHP, CSS, JavaScript). Contoh API client lintas bahasa yang disebut di deskripsi repo kemungkinan belum seluruhnya ter-push.
 
 ### Seluruh Repository di GitHub
 
 | Repository | Ukuran | Jumlah Bahasa | Bahasa yang Dipakai |
 |---|---|---|---|
-| sistem-SIA (privat) | 127,1 MB | 5 | TypeScript, JavaScript, CSS, PowerShell, HTML |
-| portoprivate | 14,1 MB | 4 | TypeScript, CSS, HTML, JavaScript |
-| for-my-fav-person | 9,6 MB | 10 | TypeScript, CSS, JavaScript, HTML, Java, Python, Go, PHP, PowerShell, Perl |
-| perpustakaan-digital | 5,9 MB | 4 | TypeScript, CSS, HTML, Dockerfile |
-| agent-stack-audit | 3,6 MB | 1 | Go |
+| sistem-SIA (privat) | 188,8 MB | 5 | TypeScript, JavaScript, CSS, PowerShell, HTML |
+| ulin-ka-curug (privat) | 59,2 MB | 4 | TypeScript, CSS, JavaScript, HTML |
+| nusapos (privat) | 44,1 MB | 8 | TypeScript, JavaScript, Java, CSS, Python, Shell, PowerShell, HTML |
+| portoprivate | 13,8 MB | 4 | TypeScript, CSS, HTML, JavaScript |
+| northshopbgl (privat) | 12,7 MB | 5 | PHP, Python, CSS, JavaScript, Batchfile |
+| for-my-fav-person | 9,3 MB | 10 | TypeScript, CSS, JavaScript, HTML, Java, Python, Go, PHP, PowerShell, Perl |
+| perpustakaan-digital | 5,8 MB | 4 | TypeScript, CSS, HTML, Dockerfile |
+| agent-stack-audit | 3,5 MB | 1 | Go |
 | geprek-supply | 2,5 MB | 2 | TypeScript, JavaScript |
+| bimbel-lentera (privat) | 2,5 MB | 2 | TypeScript, PL/pgSQL |
 | premium | 2,3 MB | 3 | PHP, CSS, JavaScript |
-| bimbel-lentera (privat) | 2,2 MB | 2 | TypeScript, PL/pgSQL |
-| UMKM-Konsep-Sistem-Informasi | 1,1 MB | 3 | TypeScript, CSS, JavaScript |
+| UMKM-Konsep-Sistem-Informasi | 1,0 MB | 3 | TypeScript, CSS, JavaScript |
 | sentinel (privat) | 791 KB | 9 | TypeScript, Python, JavaScript, PowerShell, Go, Dockerfile, CSS, PHP, Shell |
 | tugas-5 | 681 KB | 2 | HTML, JavaScript |
 | finance-web | 453 KB | 4 | TypeScript, HTML, JavaScript, CSS |
@@ -304,8 +310,8 @@ Data berikut diperbarui per 4 Desember 2026 dari GitHub, mencakup 21 repository 
 | pendapatan | 100 KB | 3 | JavaScript, CSS, HTML |
 | steam-cuci-motor | 83 KB | 5 | TypeScript, CSS, Batchfile, JavaScript, HTML |
 | pertemuan-6 | 1 KB | 1 | HTML |
-| pertemuan-1 | kurang dari 1 KB | 1 | HTML |
 | catatan-belajar | kosong menurut data bahasa GitHub | 0 | - |
+| pertemuan-1 | kurang dari 1 KB | 1 | HTML |
 
 Repository pertemuan-1, pertemuan-2, dan pertemuan-6 adalah latihan mingguan dari sesi perkuliahan, ukurannya kecil karena memang berupa exercise, bukan proyek utuh.
 
@@ -313,7 +319,7 @@ Repository pertemuan-1, pertemuan-2, dan pertemuan-6 adalah latihan mingguan dar
 
 | Kategori | Jumlah Proyek | Contoh |
 |---|---|---|
-| Bisnis dan E-commerce | 4 | premium, steam-cuci-motor, UMKM-Konsep-Sistem-Informasi, finance-web |
+| Bisnis dan E-commerce | 7 | premium, steam-cuci-motor, UMKM-Konsep-Sistem-Informasi, finance-web, nusapos, ulin-ka-curug, northshopbgl |
 | Akuntansi dan ERP | 1 | sistem-SIA |
 | Pendidikan | 1 | bimbel-lentera |
 | Sistem Informasi Akademik | 6 | geprek-supply, perpustakaan-digital, tugas-5, pertemuan-1, pertemuan-2, pertemuan-6 |
@@ -328,8 +334,11 @@ Repository pertemuan-1, pertemuan-2, dan pertemuan-6 adalah latihan mingguan dar
 
 | Repository | Terakhir Diperbarui |
 |---|---|
-| bimbel-lentera | 4 Desember 2026 |
-| sistem-SIA | 30 November 2026 |
+| sistem-SIA | 12 Desember 2026 |
+| ulin-ka-curug | 12 Desember 2026 |
+| northshopbgl | 11 Desember 2026 |
+| nusapos | 11 Desember 2026 |
+| bimbel-lentera | 8 Desember 2026 |
 | perpustakaan-digital | 14 September 2026 |
 | catatan-belajar | 11 September 2026 |
 | finance-person | 6 September 2026 |
@@ -370,13 +379,13 @@ Sistem-sistem ini belum masuk ke perhitungan statistik GitHub resmi di bagian Di
 
 ## Snapshot Kontribusi
 
-Angka berikut adalah snapshot aktivitas kontribusi GitHub per 4 Desember 2026, sebagai cadangan tertulis apabila kartu bergambar di bawah gagal dimuat.
+Angka berikut adalah snapshot aktivitas kontribusi GitHub per 12 Desember 2026, sebagai cadangan tertulis apabila kartu bergambar di bawah gagal dimuat.
 
 | Metrik | Nilai |
 |---|---|
-| Total kontribusi | 291, dihitung sejak 19 Mei 2023 (akun dibuat) |
+| Total kontribusi | 292, dihitung sejak 19 Mei 2023 (akun dibuat) |
 | Longest streak | 14 hari, periode 19 Juli sampai 1 Agustus 2026 |
-| Current streak | 0 hari, per 4 Desember (kontribusi ke repository privat bisa tidak ikut terhitung) |
+| Current streak | 0 hari, per 12 Desember (kontribusi ke repository privat bisa tidak ikut terhitung) |
 
 Angka ini akan terus berubah seiring aktivitas commit baru, dan kartu live di bagian GitHub Statistics akan otomatis mengikuti data terbaru setiap kali dibuka.
 
@@ -573,6 +582,10 @@ Aplikasi web tugas mata kuliah Sistem Informasi Akuntansi yang mensimulasikan pe
 - Hak akses per peran (Project Manager, ketua, anggota, pengunjung) yang ditegakkan di aturan database, bukan hanya di tampilan
 - Tema warna dan dasbor tersendiri untuk tiap siklus, pilihan baku dan pemeriksaan input untuk mengurangi salah ketik
 - Rancangan basis data relasional dipecah per siklus (lima database, 118 tabel) dengan tabel pilihan, plus salinan satu arah ke MySQL untuk dianalisis
+- Diagram BPMN keempat siklus di dalam aplikasi, bisa diunduh sebagai gambar atau berkas .bpmn untuk dibuka di alat BPMN
+- Dokumen cetak (penawaran, faktur, surat jalan, purchase order), laporan per siklus, dan pencarian dokumen
+- Asisten AI yang memahami keempat siklus untuk membantu anggota tim yang baru
+- Dokumen perancangan, laporan, dan slide dibangun otomatis dari satu sumber data
 - Ratusan pemeriksaan otomatis, termasuk pengujian aturan keamanan per peran di emulator
 
 **Tech Stack**
@@ -619,6 +632,9 @@ Sistem web untuk bimbingan belajar SD dan SMP yang menangani alur dari pendaftar
 | sentinel | Platform keamanan web terdistribusi dengan DAST dan AST-aware auto patching, monorepo poliglot 9 bahasa | TypeScript, Python, JavaScript, Go, dan lainnya | Private |
 | sistem-SIA | Sistem informasi akuntansi otomotif 4 siklus, simulasi untuk tugas kuliah | TypeScript, JavaScript, CSS | Private |
 | bimbel-lentera | Sistem web bimbingan belajar: situs publik, portal wali murid, dan area pengelola | TypeScript, PL/pgSQL | Private |
+| nusapos | SaaS kasir multi-tenant untuk kafe dan restoran: kasir, meja dan reservasi, pesan mandiri lewat QR, dan laporan pemilik | TypeScript, JavaScript, Java, CSS | Private |
+| ulin-ka-curug | Sistem e-tiket wisata untuk 18 curug di Kabupaten Bogor: beli tiket online, kode QR, dipindai di gerbang (pembayaran simulasi) | TypeScript, CSS, JavaScript, HTML | Private |
+| northshopbgl | Toko sederhana jual beli item game, PHP 8 tanpa framework, SQLite di lokal dan Postgres saat online | PHP, Python, CSS, JavaScript | Private |
 | finance-person | Personal finance tracker dengan Google sign-in lewat Firebase | TypeScript, CSS, JavaScript | Private |
 | agent-stack-audit | CLI read-only untuk mengaudit skill, plugin, dan hook Claude Code dari sisi konflik, beban token, dan temuan kepercayaan | Go | Public |
 | catatan-belajar | Catatan teknis dan diskusi pembelajaran pribadi | - | Public |
@@ -691,6 +707,32 @@ Proyek paling ambisius sejauh ini, platform keamanan web terdistribusi dengan ko
 
 Proyek terbesar yang sedang aktif, sistem informasi akuntansi empat siklus untuk tugas kuliah. Detail fiturnya ada di bagian Proyek Pilihan di atas.
 
+**nusapos**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Private](https://img.shields.io/badge/Visibility-Private-red?style=flat-square)
+![Kategori](https://img.shields.io/badge/Kategori-Bisnis-9cf?style=flat-square)
+
+SaaS kasir multi-tenant: satu aplikasi melayani banyak usaha dengan data yang terpisah. Mencakup kasir, denah meja dan reservasi, pesan mandiri tamu lewat QR di meja, sampai laporan untuk pemilik.
+
+**ulin-ka-curug**
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Private](https://img.shields.io/badge/Visibility-Private-red?style=flat-square)
+![Kategori](https://img.shields.io/badge/Kategori-Bisnis-9cf?style=flat-square)
+
+Sistem e-tiket wisata air terjun untuk 18 curug di Kabupaten Bogor. Pengunjung memilih curug, membeli tiket, lalu menunjukkan kode QR yang dipindai di gerbang. Seluruh pembayaran adalah simulasi.
+
+**northshopbgl**
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Private](https://img.shields.io/badge/Visibility-Private-red?style=flat-square)
+![Kategori](https://img.shields.io/badge/Kategori-Bisnis-9cf?style=flat-square)
+
+Toko sederhana jual beli item game, ditulis dengan PHP 8 tanpa framework. Memakai SQLite di komputer lokal dan Postgres saat berjalan online.
+
 **finance-person**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
@@ -735,14 +777,15 @@ Berikut urutan kronologis proyek berdasarkan tanggal update terakhir yang tercat
 7. **30 dan 31 Agustus**, premium, geprek-supply, UMKM-Konsep-Sistem-Informasi, dan sentinel diperbarui, deretan proyek storefront, pemetaan pemasok, inventory, dan keamanan
 8. **6 September**, finance-person dan agent-stack-audit diperbarui, pelacak keuangan pribadi dan alat audit berbahasa Go
 9. **11 dan 14 September**, catatan-belajar dan perpustakaan-digital diperbarui
-10. **30 November**, sistem-SIA diperbarui
-11. **4 Desember**, bimbel-lentera diperbarui, proyek yang paling aktif dikerjakan saat ini
+10. **8 Desember**, bimbel-lentera diperbarui
+11. **11 Desember**, northshopbgl dan nusapos diperbarui, dua repository baru
+12. **12 Desember**, sistem-SIA dan ulin-ka-curug diperbarui, dua proyek yang paling aktif dikerjakan saat ini
 
-Pola ini menunjukkan aktivitas yang konsisten di berbagai kategori proyek sekaligus, dengan fokus paling baru ke sistem informasi akuntansi dan sistem bimbingan belajar.
+Pola ini menunjukkan aktivitas yang konsisten di berbagai kategori proyek sekaligus, dengan fokus paling baru ke sistem informasi akuntansi, bimbingan belajar, kasir kafe, dan e-tiket wisata.
 
 ## Tech Stack
 
-Bagian ini diperbarui untuk mencerminkan 14 bahasa yang tercatat resmi di GitHub per 4 Desember 2026, ditambah bahasa tambahan yang dipakai di sistem lokal yang belum diunggah.
+Bagian ini diperbarui untuk mencerminkan 14 bahasa yang tercatat resmi di GitHub per 12 Desember 2026, ditambah bahasa tambahan yang dipakai di sistem lokal yang belum diunggah.
 
 ### Bahasa dan Tool Inti
 
@@ -767,7 +810,7 @@ Beberapa bahasa berikut belum punya ikon standar di skillicons.dev, jadi ditampi
 
 </div>
 
-Ikon dan badge di atas mewakili bahasa dan tool yang benar-benar dipakai di 21 repository GitHub ditambah 7 sistem lokal yang belum diunggah, dari TypeScript dan JavaScript sebagai fondasi utama, PHP untuk proyek storefront, Python untuk automasi suara, dan Go untuk alat baris perintah serta servis di sentinel.
+Ikon dan badge di atas mewakili bahasa dan tool yang benar-benar dipakai di 24 repository GitHub ditambah 7 sistem lokal yang belum diunggah, dari TypeScript dan JavaScript sebagai fondasi utama, PHP untuk proyek storefront, Python untuk automasi suara, dan Go untuk alat baris perintah serta servis di sentinel.
 
 <br>
 
@@ -820,18 +863,18 @@ Prinsip-prinsip ini masih dalam tahap saya pelajari dan terapkan bertahap, sejal
 
 <div align="center">
 
-![GitHub Repos](https://img.shields.io/badge/GitHub%20Repositories-21-blue?style=for-the-badge)
+![GitHub Repos](https://img.shields.io/badge/GitHub%20Repositories-24-blue?style=for-the-badge)
 ![Local Systems](https://img.shields.io/badge/Sistem%20Lokal-7-blueviolet?style=for-the-badge)
 ![Languages](https://img.shields.io/badge/Bahasa%20di%20GitHub-14-yellow?style=for-the-badge)
-![Code Size](https://img.shields.io/badge/Total%20Kode-9.52%20MB-teal?style=for-the-badge)
+![Code Size](https://img.shields.io/badge/Total%20Kode-12.38%20MB-teal?style=for-the-badge)
 ![Followers](https://img.shields.io/badge/Followers-4-lightgrey?style=for-the-badge)
 ![Following](https://img.shields.io/badge/Following-3-lightgrey?style=for-the-badge)
-![Contributions](https://img.shields.io/badge/Total%20Contributions-291-green?style=for-the-badge)
+![Contributions](https://img.shields.io/badge/Total%20Contributions-292-green?style=for-the-badge)
 ![Longest Streak](https://img.shields.io/badge/Longest%20Streak-14%20days-orange?style=for-the-badge)
 
 </div>
 
-Angka followers dan following di atas adalah data per pengecekan terakhir dan bisa berubah seiring waktu, sama seperti angka kontribusi yang tercatat di bagian Snapshot Kontribusi. Total 21 repository di GitHub ditambah 7 sistem lokal yang belum diunggah menghasilkan 28 sistem secara keseluruhan.
+Angka followers dan following di atas adalah data per pengecekan terakhir dan bisa berubah seiring waktu, sama seperti angka kontribusi yang tercatat di bagian Snapshot Kontribusi. Total 24 repository di GitHub ditambah 7 sistem lokal yang belum diunggah menghasilkan 31 sistem secara keseluruhan.
 
 <br>
 
@@ -1083,6 +1126,9 @@ Beberapa dokumentasi resmi yang jadi rujukan utama dalam mempelajari dan menerap
 | sentinel | Tidak berlaku, private |
 | sistem-SIA | Tidak berlaku, private |
 | bimbel-lentera | Tidak berlaku, private |
+| ulin-ka-curug | Tidak berlaku, private |
+| northshopbgl | Tidak berlaku, private |
+| nusapos | Tidak berlaku, private |
 | finance-person | MIT (private) |
 | agent-stack-audit | MIT |
 | catatan-belajar | Tidak ditentukan |
@@ -1133,7 +1179,7 @@ sentinel, karena langsung menerapkan konsep DAST dan auto patching berbasis AST,
 <details>
 <summary>Bahasa pemrograman apa yang paling banyak dipakai?</summary>
 <br>
-TypeScript, dipakai sebagai bahasa utama di 12 dari 21 repository, mulai dari platform bisnis sampai proyek personal.
+TypeScript, dipakai sebagai bahasa utama di 14 dari 24 repository, mulai dari platform bisnis sampai proyek personal.
 </details>
 
 <details>
@@ -1260,6 +1306,9 @@ Jumlah repository diperbarui dari 16 menjadi 20, ditambahkan sistem-SIA, finance
 **Pembaruan data 4 Desember 2026**
 Ditambahkan bimbel-lentera (privat), sehingga jumlah repository menjadi 21. Distribusi bahasa, ukuran repository, timeline, dan snapshot kontribusi dihitung ulang dari data GitHub.
 
+**Pembaruan data 12 Desember 2026**
+Ditambahkan tiga repository privat (ulin-ka-curug, northshopbgl, nusapos), sehingga jumlah repository menjadi 24. Distribusi bahasa, ukuran repository, timeline, dan snapshot kontribusi dihitung ulang dari data GitHub, dan bagian sistem-SIA diperbarui dengan fitur terbaru.
+
 **Penambahan catatan reliabilitas gambar**
 Ditambahkan penjelasan soal kartu statistik GitHub yang kadang gagal muat akibat rate limit layanan pihak ketiga, lengkap dengan solusi permanen berupa self-hosting instance pribadi.
 
@@ -1309,7 +1358,7 @@ Dibangun dan terus dirawat oleh Damta Noviyan Muhamad Faiz, mahasiswa Sistem Inf
 [Kembali ke Daftar Isi](#daftar-isi)
 
 <sub>Terakhir diperbarui mengikuti sesi penyusunan README ini.</sub>
-<sub>Dari 21 repository dan terus bertambah.</sub>
+<sub>Dari 24 repository dan terus bertambah.</sub>
 <sub>Selamat membaca, dan terima kasih sudah sampai di baris terakhir.</sub>
 
 </div>
